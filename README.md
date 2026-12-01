@@ -17,11 +17,10 @@ know its ins-and-outs.
 ## How?
 
 As I've been learning more about open source development, I've been also
-learning about how public repos are meant to be maintained, how commits should
-be written (e.g. [Conventional Commits][conv-com]), why public pull requests to
-your own main branch are a good idea (it helps documenting changes), etc. If you
-take a look at my other repos, you'll see that those have gone through messy
-development practices.
+learning about how public repos are meant to be maintained, how good commits are
+made, why public pull requests to your own main branch are a good idea (it helps
+documenting changes), etc. If you take a look at my other repos, you'll see that
+those have gone through messy development practices.
 
 However this is a website/blog, so the most important of what is going on here
 happens privately and locally on my system first, namely my writings. I do
