@@ -42,5 +42,3 @@ LICENSE file.
 However, the gist of it is that _content_ is **not** licensed (text and images),
 but the rest of the repo is MIT (namely the code and whatever tools might be
 added to build or deploy the site).
-
-[conv-com]: https://www.conventionalcommits.org/en/v1.0.0/
