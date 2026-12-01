@@ -2,7 +2,7 @@
 title = 'Por qué no la locución "en base a"'
 date = 2026-12-01T12:31:53+01:00
 author = 'Ariadna'
-tags = ['ensayo']
+tags = ['artículo', 'lingüística']
 +++
 
 Si hay una expresión que me produce cierto terror gramatical es _en base a._
