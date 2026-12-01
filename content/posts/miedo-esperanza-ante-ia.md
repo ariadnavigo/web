@@ -2,7 +2,7 @@
 title = 'Mi miedo (y esperanza) ante la Inteligencia Artificial'
 date = '2026-08-25T13:00:39+02:00'
 author = 'Ariadna'
-tags = ['ensayo']
+tags = ['artículo', 'lingüística']
 +++
 
 A decir verdad, llevo casi un mes --o más-- intentando escribir _algo_ sobre IA.
