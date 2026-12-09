@@ -1,7 +1,7 @@
 +++
-title = "Contact"
-date = '2026-09-03T12:45:45+02:00'
-author = "Ariadna"
+title = 'Contact'
+date = 2026-09-03T12:45:45+02:00
+author = 'Ariadna'
 +++
 
 <!-- Hack -->

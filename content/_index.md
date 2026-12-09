@@ -1,7 +1,7 @@
 +++
-lead = "Lingüista, traductora y (a veces) escritora"
-date = "2026-06-04T12:20:12+02:00"
-author = "Ariadna"
+lead = 'Lingüista, traductora y (a veces) escritora'
+date = 2026-06-04T12:20:12+02:00
+author = 'Ariadna'
 +++
 
 [_English version_](/en)

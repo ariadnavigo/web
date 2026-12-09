@@ -1,8 +1,8 @@
 +++
-title = "Cierre"
-date = "2026-03-05T00:50:14+01:00"
-author = "Ariadna"
-tags = ["cuento corto"]
+title = 'Cierre'
+date = 2026-03-05T00:50:14+01:00
+author = 'Ariadna'
+tags = ['cuento corto']
 +++
 
 Detrás de la cristalera de aquella panadería, la vendedora limpiaba con el trapo

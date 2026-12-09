@@ -1,8 +1,8 @@
 +++
-title = "En la ciudad"
-date = '2026-04-08T13:55:27+02:00'
-author = "Ariadna"
-tags = ["cuento corto", "las diosas"]
+title = 'En la ciudad'
+date = 2026-04-08T13:55:27+02:00
+author = 'Ariadna'
+tags = ['cuento corto', 'las diosas']
 +++
 
 Cruzó las piernas por debajo de la mesa y miró a su alrededor. Se había sentado

@@ -1,8 +1,8 @@
 +++
-title = "Una cafetería"
-date = '2026-01-23T17:04:31+01:00'
-author = "Ariadna"
-tags = ["cuento corto"]
+title = 'Una cafetería'
+date = 2026-01-23T17:04:31+01:00
+author = 'Ariadna'
+tags = ['cuento corto']
 +++
 
 Era un mediodía de invierno, con sol. La cafetería se había vaciado de improviso

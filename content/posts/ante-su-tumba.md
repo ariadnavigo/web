@@ -1,6 +1,6 @@
 +++
 title = 'Ante su tumba'
-date = '2026-07-20T21:22:27+02:00'
+date = 2026-07-20T21:22:27+02:00
 author = 'Ariadna'
 tags = ['cuento corto']
 +++

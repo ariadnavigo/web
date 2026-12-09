@@ -1,8 +1,8 @@
 +++
-title = "Fregadero"
-date = "2026-02-21T13:48:37+01:00"
-author = "Ariadna"
-tags = ["microcuento"]
+title = 'Fregadero'
+date = 2026-02-21T13:48:37+01:00
+author = 'Ariadna'
+tags = ['microcuento']
 +++
 
 La espuma del detergente de platos cubría de blanco sus manos de piel morena.

@@ -1,8 +1,8 @@
 +++
-title = "La flor que no estaba marchita"
-date = '2026-02-06T12:46:43+01:00'
-author = "Ariadna"
-tags = ["cuento corto"]
+title = 'La flor que no estaba marchita'
+date = 2026-02-06T12:46:43+01:00
+author = 'Ariadna'
+tags = ['cuento corto']
 +++
 
 En el barrio histórico de aquella ciudad hacía un sol brillante que evaporaba
