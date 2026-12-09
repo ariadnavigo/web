@@ -8,14 +8,14 @@ copyright = "Copyright (c) Ariadna Vigo"
 
 [build]
 [build.cleanDestinationDir]
-enable = "true"
+enable = true
 
 [params]
-showThemeNotice = "true"
-showFooterEverywhere = "true"
-theme = "dark"
+showThemeNotice = true
+showFooterEverywhere = true
+theme = "auto"
 palette = "dracula"
-showPostsSummary = "true"
+showPostsSummary = true
 author = "Ariadna Vigo"
 subtitle = "Relatos y otros textos de la lingüista Ariadna Vigo"
 keywords = "lingüista, correcciones, consultoría, lenguas, narrativa, poesía, ensayo"
