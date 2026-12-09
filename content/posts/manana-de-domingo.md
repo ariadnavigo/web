@@ -1,8 +1,8 @@
 +++
-title = "Mañana de domingo"
-date = '2026-06-02T14:44:58+02:00'
-author = "Ariadna"
-tags = ["cuento corto"]
+title = 'Mañana de domingo'
+date = 2026-06-02T14:44:58+02:00
+author = 'Ariadna'
+tags = ['cuento corto']
 +++
 
 María abrió los ojos con sueño porque un rayo de sol le dio en la cara desde la

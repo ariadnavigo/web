@@ -1,6 +1,6 @@
 +++
 title = 'Mi miedo (y esperanza) ante la Inteligencia Artificial'
-date = '2026-08-25T13:00:39+02:00'
+date = 2026-08-25T13:00:39+02:00
 author = 'Ariadna'
 tags = ['artículo', 'lingüística']
 +++

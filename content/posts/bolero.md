@@ -1,8 +1,8 @@
 +++
-title = "Bolero"
-date = '2026-02-13T12:30:06+01:00'
-author = "Ariadna"
-tags = ["cuento", "las diosas"]
+title = 'Bolero'
+date = 2026-02-13T12:30:06+01:00
+author = 'Ariadna'
+tags = ['cuento', 'las diosas']
 +++
 
 La sala de baile era luminosa. Sus paredes eran blancas, con grandes ventanales

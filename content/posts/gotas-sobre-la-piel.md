@@ -1,8 +1,8 @@
 +++
-title = "Gotas sobre la piel"
-date = '2026-03-14T10:59:40+01:00'
-author = "Ariadna"
-tags = ["cuento corto", "las diosas"]
+title = 'Gotas sobre la piel'
+date = 2026-03-14T10:59:40+01:00
+author = 'Ariadna'
+tags = ['cuento corto', 'las diosas']
 +++
 
 <!--Para ti, Madre... y para mí -->

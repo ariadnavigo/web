@@ -1,8 +1,8 @@
 +++
-title = "Hogar"
-date = "2026-01-20T01:16:42+01:00"
-author = "Ariadna"
-tags = ["cuento corto"]
+title = 'Hogar'
+date = 2026-01-20T01:16:42+01:00
+author = 'Ariadna'
+tags = ['cuento corto']
 +++
 
 La niña entró corriendo a su nueva habitación. Se tiró encima de la cama, aun

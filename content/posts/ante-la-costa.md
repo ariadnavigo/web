@@ -1,8 +1,8 @@
 +++
-title = "Ante la costa"
-date = '2026-02-02T01:52:28+01:00'
-author = "Ariadna"
-tags = ["cuento"]
+title = 'Ante la costa'
+date = 2026-02-02T01:52:28+01:00
+author = 'Ariadna'
+tags = ['cuento']
 +++
 
 El viento frío de invierno le helaba los hombros descubiertos. Era un día gris,

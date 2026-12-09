@@ -1,7 +1,7 @@
 +++
-title = "Language Services & Consulting"
-date = '2026-10-29T13:01:40+01:00'
-author = "Ariadna"
+title = 'Language Services & Consulting'
+date = 2026-10-29T13:01:40+01:00
+author = 'Ariadna'
 +++
 
 <!-- Hack -->

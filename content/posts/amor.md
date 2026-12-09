@@ -1,6 +1,6 @@
 +++
 title = 'Amor'
-date = '2026-11-19T13:34:54+01:00'
+date = 2026-11-19T13:34:54+01:00
 author = 'Ariadna'
 tags = ['cuento corto']
 +++

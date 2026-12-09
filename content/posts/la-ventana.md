@@ -1,8 +1,8 @@
 +++
-title = "La ventana"
-date = '2026-02-20T12:55:45+01:00'
-author = "Ariadna"
-tags = ["cuento corto"]
+title = 'La ventana'
+date = 2026-02-20T12:55:45+01:00
+author = 'Ariadna'
+tags = ['cuento corto']
 +++
 
 Llovía. La muchacha estaba arropada en su manta, sentada de piernas cruzadas
