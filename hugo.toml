@@ -13,7 +13,7 @@ enable = true
 [params]
 showThemeNotice = true
 showFooterEverywhere = true
-theme = "auto"
+theme = "dark"
 palette = "dracula"
 showPostsSummary = true
 author = "Ariadna Vigo"
